@@ -8,3 +8,6 @@ Route::get('/', function () {
 Route::get('/chat', function () {
     return view('chat');
 });
+Route::get('/user', function () {
+    return view('user');
+});
